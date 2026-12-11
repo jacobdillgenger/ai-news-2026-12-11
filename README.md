@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **51** digests · **259** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **52** digests · **262** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:42 | 3 | [2026-12-11_2142.md](2026-12-11_2142.md) | From data centers to baseball fields, AI spots construction from orbit and predicts when… |
 | 21:23 | 2 | [2026-12-11_2123.md](2026-12-11_2123.md) | OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten |
 | 21:04 | 3 | [2026-12-11_2104.md](2026-12-11_2104.md) | Midjourney is back with a major V9 update to its AI image generator |
 | 20:41 | 2 | [2026-12-11_2041.md](2026-12-11_2041.md) | Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 |
