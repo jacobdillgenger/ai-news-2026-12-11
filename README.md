@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **257** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **259** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:23 | 2 | [2026-12-11_2123.md](2026-12-11_2123.md) | OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten |
 | 21:04 | 3 | [2026-12-11_2104.md](2026-12-11_2104.md) | Midjourney is back with a major V9 update to its AI image generator |
 | 20:41 | 2 | [2026-12-11_2041.md](2026-12-11_2041.md) | Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 |
 | 20:23 | 6 | [2026-12-11_2023.md](2026-12-11_2023.md) | Can cryptography keep pace with AI? |
