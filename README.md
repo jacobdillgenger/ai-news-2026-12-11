@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **195** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **201** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:40 | 6 | [2026-12-11_1640.md](2026-12-11_1640.md) | Новые твердотельные аккумуляторы выдерживают 4000 циклов зарядки при высокой температуре |
 | 16:16 | 13 | [2026-12-11_1616.md](2026-12-11_1616.md) | TechSmith’s Matt Pierce says training can now start from a few screenshots |
 | 15:46 | 6 | [2026-12-11_1546.md](2026-12-11_1546.md) | Поиск уязвимостей в продуктах VK доверили ИИ-хакеру |
 | 15:28 | 11 | [2026-12-11_1528.md](2026-12-11_1528.md) | Serve Robotics to Connect 1,700 Robots to T-Mobile’s 5G Network |
