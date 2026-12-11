@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **39** digests · **201** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **40** digests · **211** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:06 | 10 | [2026-12-11_1706.md](2026-12-11_1706.md) | Sex, drugs, and security clearances: The trouble with nationalizing AI |
 | 16:40 | 6 | [2026-12-11_1640.md](2026-12-11_1640.md) | Новые твердотельные аккумуляторы выдерживают 4000 циклов зарядки при высокой температуре |
 | 16:16 | 13 | [2026-12-11_1616.md](2026-12-11_1616.md) | TechSmith’s Matt Pierce says training can now start from a few screenshots |
 | 15:46 | 6 | [2026-12-11_1546.md](2026-12-11_1546.md) | Поиск уязвимостей в продуктах VK доверили ИИ-хакеру |
