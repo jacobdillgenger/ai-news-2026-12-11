@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **22** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:33 | 1 | [2026-12-11_0233.md](2026-12-11_0233.md) | Canada Unveils Intelligence Strategy to Expand Overseas Spying and Build Sovereign AI |
 | 02:10 | 2 | [2026-12-11_0210.md](2026-12-11_0210.md) | Nvidia’s stock gives back its Huang bump entirely |
 | 01:46 | 2 | [2026-12-11_0146.md](2026-12-11_0146.md) | Yadro нашла замену зарубежным измерительным приборам для производства российских базовых… |
 | 01:25 | 6 | [2026-12-11_0125.md](2026-12-11_0125.md) | China’s cheap AI models are threatening Silicon Valley’s business model |
