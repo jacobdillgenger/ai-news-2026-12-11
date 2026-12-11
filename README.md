@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **49** digests · **254** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **50** digests · **257** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:04 | 3 | [2026-12-11_2104.md](2026-12-11_2104.md) | Midjourney is back with a major V9 update to its AI image generator |
 | 20:41 | 2 | [2026-12-11_2041.md](2026-12-11_2041.md) | Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 |
 | 20:23 | 6 | [2026-12-11_2023.md](2026-12-11_2023.md) | Can cryptography keep pace with AI? |
 | 19:59 | 5 | [2026-12-11_1959.md](2026-12-11_1959.md) | ИИ-брелок M\*\*a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошиб… |
