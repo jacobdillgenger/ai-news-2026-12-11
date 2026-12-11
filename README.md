@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **54** digests · **271** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **55** digests · **272** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:44 | 1 | [2026-12-11_2244.md](2026-12-11_2244.md) | США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специа… |
 | 22:19 | 4 | [2026-12-11_2219.md](2026-12-11_2219.md) | USA: Bundesstaat Maryland verhängt Notstand nach Cyberangriffen |
 | 21:58 | 5 | [2026-12-11_2158.md](2026-12-11_2158.md) | SpaceX is building a 64-foot wall around its data centers. Will it stop complaints? |
 | 21:42 | 3 | [2026-12-11_2142.md](2026-12-11_2142.md) | From data centers to baseball fields, AI spots construction from orbit and predicts when… |
