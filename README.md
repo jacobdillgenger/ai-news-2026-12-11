@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **67** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **70** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:18 | 3 | [2026-12-11_1018.md](2026-12-11_1018.md) | Musikverlage gegen Anthropic: Anthropic-Chef soll Libgen-Torrents abgesegnet haben |
 | 09:50 | 2 | [2026-12-11_0950.md](2026-12-11_0950.md) | Le réseau texan écarte 18 grands projets après l'audit des centres de données |
 | 09:07 | 4 | [2026-12-11_0907.md](2026-12-11_0907.md) | Unternehmenswissen nutzbar machen |
 | 08:48 | 3 | [2026-12-11_0848.md](2026-12-11_0848.md) | AI agent Instinct rolls out its own app ahead of WhatsApp removal |
