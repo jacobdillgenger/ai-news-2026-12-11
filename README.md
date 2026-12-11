@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **122** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **132** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:23 | 10 | [2026-12-11_1323.md](2026-12-11_1323.md) | Albanese Calls AI a Major Factor in Global Cyberattack Surge |
 | 12:57 | 8 | [2026-12-11_1257.md](2026-12-11_1257.md) | Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates |
 | 12:28 | 5 | [2026-12-11_1228.md](2026-12-11_1228.md) | Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales |
 | 12:11 | 5 | [2026-12-11_1211.md](2026-12-11_1211.md) | AI is about to bestow income inequality we’ve never seen before |
