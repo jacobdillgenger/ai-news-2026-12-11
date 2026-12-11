@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **246** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **252** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:23 | 6 | [2026-12-11_2023.md](2026-12-11_2023.md) | Can cryptography keep pace with AI? |
 | 19:59 | 5 | [2026-12-11_1959.md](2026-12-11_1959.md) | ИИ-брелок M\*\*a Muse Charm похвалили за удобство и раскритиковали за ограниченность и ошиб… |
 | 19:35 | 2 | [2026-12-11_1935.md](2026-12-11_1935.md) | Hitachi and Sakana AI team up on AI that fixes flaws in infrastructure |
 | 19:05 | 1 | [2026-12-11_1905.md](2026-12-11_1905.md) | Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text,… |
