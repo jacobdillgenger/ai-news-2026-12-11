@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **114** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **122** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:57 | 8 | [2026-12-11_1257.md](2026-12-11_1257.md) | Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates |
 | 12:28 | 5 | [2026-12-11_1228.md](2026-12-11_1228.md) | Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales |
 | 12:11 | 5 | [2026-12-11_1211.md](2026-12-11_1211.md) | AI is about to bestow income inequality we’ve never seen before |
 | 11:48 | 8 | [2026-12-11_1148.md](2026-12-11_1148.md) | Australia says cyber threats 'accelerated' by AI after major hacks |
