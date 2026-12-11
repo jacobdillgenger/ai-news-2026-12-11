@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **40** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **48** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:41 | 8 | [2026-12-11_0741.md](2026-12-11_0741.md) | After Practo, Shashank ND Wants to Catch Diseases Before They Strike |
 | 07:13 | 3 | [2026-12-11_0713.md](2026-12-11_0713.md) | 32 дюйма, 4K и аккумулятор с беспроводной зарядкой. Hisense представила необычный мобильн… |
 | 06:47 | 2 | [2026-12-11_0647.md](2026-12-11_0647.md) | Anne Canteaut, cryptographe : « Une attaque majeure sur un système cryptographique mettra… |
 | 06:19 | 5 | [2026-12-11_0619.md](2026-12-11_0619.md) | 4K, три камеры, ночная съёмка с ИИ и питание от солнечной панели. Baseus представила виде… |
