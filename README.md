@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **36** digests · **176** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **37** digests · **182** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:46 | 6 | [2026-12-11_1546.md](2026-12-11_1546.md) | Поиск уязвимостей в продуктах VK доверили ИИ-хакеру |
 | 15:28 | 11 | [2026-12-11_1528.md](2026-12-11_1528.md) | Serve Robotics to Connect 1,700 Robots to T-Mobile’s 5G Network |
 | 14:58 | 9 | [2026-12-11_1458.md](2026-12-11_1458.md) | Why Intent Is the New Security Perimeter for AI Agents |
 | 14:31 | 5 | [2026-12-11_1431.md](2026-12-11_1431.md) | What does it mean for AI to be conscious? A philosopher who studies AI ethics explains |
