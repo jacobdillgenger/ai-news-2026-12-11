@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **11** digests · **27** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **12** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:31 | 2 | [2026-12-11_0531.md](2026-12-11_0531.md) | Voice AI Started Speaking India's Language in 2026 |
 | 04:46 | 1 | [2026-12-11_0446.md](2026-12-11_0446.md) | Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code |
 | 04:29 | 1 | [2026-12-11_0429.md](2026-12-11_0429.md) | OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing |
 | 03:44 | 1 | [2026-12-11_0344.md](2026-12-11_0344.md) | Micron Ships Automotive LPDDR6 Samples for AI Vehicle Platforms |
