@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **54** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **58** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:27 | 4 | [2026-12-11_0827.md](2026-12-11_0827.md) | Тысяча терминов и восемь часов аудио: Google выпустила модели Gemini Transcribe 1 для рас… |
 | 07:59 | 6 | [2026-12-11_0759.md](2026-12-11_0759.md) | OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours |
 | 07:41 | 8 | [2026-12-11_0741.md](2026-12-11_0741.md) | After Practo, Shashank ND Wants to Catch Diseases Before They Strike |
 | 07:13 | 3 | [2026-12-11_0713.md](2026-12-11_0713.md) | 32 дюйма, 4K и аккумулятор с беспроводной зарядкой. Hisense представила необычный мобильн… |
