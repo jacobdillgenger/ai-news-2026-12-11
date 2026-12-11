@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **20** digests · **61** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **21** digests · **65** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:07 | 4 | [2026-12-11_0907.md](2026-12-11_0907.md) | Unternehmenswissen nutzbar machen |
 | 08:48 | 3 | [2026-12-11_0848.md](2026-12-11_0848.md) | AI agent Instinct rolls out its own app ahead of WhatsApp removal |
 | 08:27 | 4 | [2026-12-11_0827.md](2026-12-11_0827.md) | Тысяча терминов и восемь часов аудио: Google выпустила модели Gemini Transcribe 1 для рас… |
 | 07:59 | 6 | [2026-12-11_0759.md](2026-12-11_0759.md) | OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours |
