@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **45** digests · **239** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **46** digests · **241** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:35 | 2 | [2026-12-11_1935.md](2026-12-11_1935.md) | Hitachi and Sakana AI team up on AI that fixes flaws in infrastructure |
 | 19:05 | 1 | [2026-12-11_1905.md](2026-12-11_1905.md) | Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text,… |
 | 18:45 | 6 | [2026-12-11_1845.md](2026-12-11_1845.md) | AI is accelerating cyberattacks. But these six steps can help organizations defend themse… |
 | 18:21 | 6 | [2026-12-11_1821.md](2026-12-11_1821.md) | Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series |
