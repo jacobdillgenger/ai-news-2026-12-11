@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **27** digests · **104** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **28** digests · **109** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:11 | 5 | [2026-12-11_1211.md](2026-12-11_1211.md) | AI is about to bestow income inequality we’ve never seen before |
 | 11:48 | 8 | [2026-12-11_1148.md](2026-12-11_1148.md) | Australia says cyber threats 'accelerated' by AI after major hacks |
 | 11:22 | 3 | [2026-12-11_1122.md](2026-12-11_1122.md) | Adobe expects 3% recurring revenue growth in its new CEO’s first year |
 | 11:05 | 14 | [2026-12-11_1105.md](2026-12-11_1105.md) | Australian researchers create font to frustrate AI bots |
