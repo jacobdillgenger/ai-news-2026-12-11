@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:46 | 2 | [2026-12-11_0146.md](2026-12-11_0146.md) | Yadro нашла замену зарубежным измерительным приборам для производства российских базовых… |
 | 01:25 | 6 | [2026-12-11_0125.md](2026-12-11_0125.md) | China’s cheap AI models are threatening Silicon Valley’s business model |
 | 01:07 | 1 | [2026-12-11_0107.md](2026-12-11_0107.md) | The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China |
 | 00:29 | 4 | [2026-12-11_0029.md](2026-12-11_0029.md) | Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee |
