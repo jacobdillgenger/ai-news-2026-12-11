@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **156** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **165** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:58 | 9 | [2026-12-11_1458.md](2026-12-11_1458.md) | Why Intent Is the New Security Perimeter for AI Agents |
 | 14:31 | 5 | [2026-12-11_1431.md](2026-12-11_1431.md) | What does it mean for AI to be conscious? A philosopher who studies AI ethics explains |
 | 14:13 | 7 | [2026-12-11_1413.md](2026-12-11_1413.md) | Entwicklung von KI: »Nichts davon ist normal« |
 | 13:52 | 12 | [2026-12-11_1352.md](2026-12-11_1352.md) | L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg |
