@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **52** digests · **262** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **53** digests · **267** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:58 | 5 | [2026-12-11_2158.md](2026-12-11_2158.md) | SpaceX is building a 64-foot wall around its data centers. Will it stop complaints? |
 | 21:42 | 3 | [2026-12-11_2142.md](2026-12-11_2142.md) | From data centers to baseball fields, AI spots construction from orbit and predicts when… |
 | 21:23 | 2 | [2026-12-11_2123.md](2026-12-11_2123.md) | OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten |
 | 21:04 | 3 | [2026-12-11_2104.md](2026-12-11_2104.md) | Midjourney is back with a major V9 update to its AI image generator |
