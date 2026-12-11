@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **44** digests · **238** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **45** digests · **239** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:05 | 1 | [2026-12-11_1905.md](2026-12-11_1905.md) | Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text,… |
 | 18:45 | 6 | [2026-12-11_1845.md](2026-12-11_1845.md) | AI is accelerating cyberattacks. But these six steps can help organizations defend themse… |
 | 18:21 | 6 | [2026-12-11_1821.md](2026-12-11_1821.md) | Matt Biringer, Co-Founder and CEO of North.cloud – Interview Series |
 | 18:01 | 9 | [2026-12-11_1801.md](2026-12-11_1801.md) | 10 years: From a landmark paper to one million AI eye screenings |
