@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **211** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **217** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:35 | 6 | [2026-12-11_1735.md](2026-12-11_1735.md) | Qwen-SVG: Alibaba erzeugt Bilder, Animationen, Text und Ton als reinen Code und sieht dar… |
 | 17:06 | 10 | [2026-12-11_1706.md](2026-12-11_1706.md) | Sex, drugs, and security clearances: The trouble with nationalizing AI |
 | 16:40 | 6 | [2026-12-11_1640.md](2026-12-11_1640.md) | Новые твердотельные аккумуляторы выдерживают 4000 циклов зарядки при высокой температуре |
 | 16:16 | 13 | [2026-12-11_1616.md](2026-12-11_1616.md) | TechSmith’s Matt Pierce says training can now start from a few screenshots |
