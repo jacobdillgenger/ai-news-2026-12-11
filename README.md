@@ -1,10 +1,11 @@
 # AI News · 11 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **35** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:19 | 5 | [2026-12-11_0619.md](2026-12-11_0619.md) | 4K, три камеры, ночная съёмка с ИИ и питание от солнечной панели. Baseus представила виде… |
 | 05:57 | 1 | [2026-12-11_0557.md](2026-12-11_0557.md) | Who is Time Person of The Year Dario Amodei? |
 | 05:31 | 2 | [2026-12-11_0531.md](2026-12-11_0531.md) | Voice AI Started Speaking India's Language in 2026 |
 | 04:46 | 1 | [2026-12-11_0446.md](2026-12-11_0446.md) | Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code |
